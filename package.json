@@ -1,0 +1,31 @@
+{
+  "name": "scrollscope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSS Scroll-Driven Animation (scroll() / view()) & animation-range Visual Studio built with TypeScript, Next.js, RenderJoy, RenderJet, and FastAPI",
+  "author": "Jatin Sharma <https://jatinsh.netlify.app/>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev -p 8097",
+    "build": "next build",
+    "start": "next start -p 8097",
+    "typecheck": "tsc --noEmit",
+    "test": "npx tsx --test tests/scroll.test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
